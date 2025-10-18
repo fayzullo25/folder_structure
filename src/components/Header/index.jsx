@@ -1,0 +1,11 @@
+import React from 'react'
+
+const index = () => {
+  return (
+    <header>
+        <h1>Header</h1>
+    </header>
+  )
+}
+
+export default index
